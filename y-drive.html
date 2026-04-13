@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YnovRide - Covoiturage Campus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <!-- Nav -->
+  <div class="nav">
+    <div class="nav-logo">
+      <div class="nav-logo-badge"><span>BDE</span></div>
+      <div>
+        <div class="nav-title">YnovRide</div>
+        <div class="nav-sub">Campus Mont-Saint-Aignan</div>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="notif-btn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 01-3.46 0"/></svg>
+      </div>
+      <div class="avatar">LM</div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-label">BDE Ynov Rouen</div>
+    <div class="hero-title">Où allez-vous ?</div>
+    <div class="hero-sub">Partagez un trajet pour les events</div>
+    <div class="hero-search">
+      <div class="hero-search-icon">
+        <svg width="8" height="8" viewBox="0 0 16 16" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2"><circle cx="7" cy="7" r="5"/><path d="M11 11l3 3"/></svg>
+      </div>
+      <div class="hero-search-text">Destination ou événement...</div>
+    </div>
+    <div class="hero-pills">
+      <div class="pill active">Tous les trajets</div>
+      <div class="pill">Événements BDE</div>
+      <div class="pill">Rouen centre</div>
+      <div class="pill">Le Havre</div>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-bar">
+    <div class="stat-item"><div class="stat-num">24</div><div class="stat-lbl">Trajets dispo</div></div>
+    <div class="stat-item"><div class="stat-num">142</div><div class="stat-lbl">Étudiants actifs</div></div>
+    <div class="stat-item"><div class="stat-num">8</div><div class="stat-lbl">Events à venir</div></div>
+  </div>
+
+  <!-- Upcoming events -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-title">Événements BDE</div>
+      <div class="see-all">Voir tout</div>
+    </div>
+    <div class="events-scroll">
+      <div class="event-card">
+        <div class="event-date-badge">Sam 19 avr</div>
+        <div class="event-name">Soirée Intégration</div>
+        <div class="event-location">Le Havre — Dock B</div>
+        <div class="event-spots">
+          <div class="spot-bar-bg"><div class="spot-bar-fill" style="width:70%"></div></div>
+          <div class="spot-text">14 places</div>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-date-badge">Ven 25 avr</div>
+        <div class="event-name">Tournoi Gaming</div>
+        <div class="event-location">Rouen — Kindarena</div>
+        <div class="event-spots">
+          <div class="spot-bar-bg"><div class="spot-bar-fill" style="width:40%"></div></div>
+          <div class="spot-text">22 places</div>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-date-badge">Sam 3 mai</div>
+        <div class="event-name">Weekend BDE</div>
+        <div class="event-location">Étretat</div>
+        <div class="event-spots">
+          <div class="spot-bar-bg"><div class="spot-bar-fill" style="width:90%"></div></div>
+          <div class="spot-text">3 places</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trajets disponibles -->
+  <div class="section" style="margin-top:20px;">
+    <div class="section-header">
+      <div class="section-title">Prochains trajets</div>
+      <div class="see-all">Filtrer</div>
+    </div>
+
+    <!-- Trip 1 -->
+    <div class="trip-card">
+      <div class="trip-header">
+        <div class="trip-user">
+          <div class="trip-avatar" style="background:var(--color-background-info);color:var(--color-text-info);">TL</div>
+          <div>
+            <div class="trip-name">Thomas L.</div>
+            <div class="trip-promo">Promo 2026 · 4.8 ★</div>
+          </div>
+        </div>
+        <div class="trip-price">Gratuit <span>/ pers.</span></div>
+      </div>
+      <div class="trip-route">
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div class="route-dot" style="background:#3B8BD4;"></div>
+          <div class="route-line"></div>
+          <div class="route-dot" style="background:#E24B4A;"></div>
+        </div>
+        <div class="route-info">
+          <div class="route-point">
+            <div class="route-time">18h30</div>
+            <div class="route-place">Campus Ynov, MSA</div>
+          </div>
+          <div class="route-point">
+            <div class="route-time">19h15</div>
+            <div class="route-place">Dock B, Le Havre</div>
+          </div>
+        </div>
+      </div>
+      <div class="trip-footer">
+        <div class="trip-seats">
+          <div class="seat taken"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" opacity=".4"/></svg></div>
+          <div class="seat taken"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" opacity=".4"/></svg></div>
+          <div class="seat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z"/></svg></div>
+          <div class="seat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z"/></svg></div>
+          <div style="font-size:12px;color:var(--color-text-secondary);margin-left:4px;">2/4 places</div>
+        </div>
+        <div class="trip-tag tag-event">Soirée Intégration</div>
+      </div>
+    </div>
+
+    <!-- Trip 2 -->
+    <div class="trip-card">
+      <div class="trip-header">
+        <div class="trip-user">
+          <div class="trip-avatar" style="background:var(--color-background-success);color:var(--color-text-success);">SM</div>
+          <div>
+            <div class="trip-name">Sarah M.</div>
+            <div class="trip-promo">Promo 2025 · 4.9 ★</div>
+          </div>
+        </div>
+        <div class="trip-price">2€ <span>/ pers.</span></div>
+      </div>
+      <div class="trip-route">
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div class="route-dot" style="background:#3B8BD4;"></div>
+          <div class="route-line"></div>
+          <div class="route-dot" style="background:#E24B4A;"></div>
+        </div>
+        <div class="route-info">
+          <div class="route-point">
+            <div class="route-time">08h15</div>
+            <div class="route-place">Gare de Rouen</div>
+          </div>
+          <div class="route-point">
+            <div class="route-time">08h45</div>
+            <div class="route-place">Campus Ynov, MSA</div>
+          </div>
+        </div>
+      </div>
+      <div class="trip-footer">
+        <div class="trip-seats">
+          <div class="seat taken"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" opacity=".4"/></svg></div>
+          <div class="seat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z"/></svg></div>
+          <div class="seat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z"/></svg></div>
+          <div style="font-size:12px;color:var(--color-text-secondary);margin-left:4px;">1/3 places</div>
+        </div>
+        <div class="trip-tag tag-regular">Trajet quotidien</div>
+      </div>
+    </div>
+
+    <!-- Trip 3 -->
+    <div class="trip-card">
+      <div class="trip-header">
+        <div class="trip-user">
+          <div class="trip-avatar" style="background:var(--color-background-warning);color:var(--color-text-warning);">AB</div>
+          <div>
+            <div class="trip-name">Alex B.</div>
+            <div class="trip-promo">Promo 2027 · 4.6 ★</div>
+          </div>
+        </div>
+        <div class="trip-price">3€ <span>/ pers.</span></div>
+      </div>
+      <div class="trip-route">
+        <div style="display:flex;flex-direction:column;align-items:center">
+          <div class="route-dot" style="background:#3B8BD4;"></div>
+          <div class="route-line"></div>
+          <div class="route-dot" style="background:#E24B4A;"></div>
+        </div>
+        <div class="route-info">
+          <div class="route-point">
+            <div class="route-time">19h00</div>
+            <div class="route-place">Campus Ynov, MSA</div>
+          </div>
+          <div class="route-point">
+            <div class="route-time">19h50</div>
+            <div class="route-place">Rouen — Kindarena</div>
+          </div>
+        </div>
+      </div>
+      <div class="trip-footer">
+        <div class="trip-seats">
+          <div class="seat taken"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" opacity=".4"/></svg></div>
+          <div class="seat taken"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" opacity=".4"/></svg></div>
+          <div class="seat taken"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z" opacity=".4"/></svg></div>
+          <div class="seat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z"/></svg></div>
+          <div style="font-size:12px;color:var(--color-text-secondary);margin-left:4px;">3/4 places</div>
+        </div>
+        <div class="trip-tag tag-event">Tournoi Gaming</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAB -->
+  <div class="fab-wrap pb">
+    <div class="fab">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+      Proposer un trajet
+    </div>
+  </div>
+
+  <!-- Bottom nav -->
+  <div class="bottom-nav">
+    <div class="nav-item active">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      <div class="nav-label" style="color:var(--color-text-primary)">Accueil</div>
+    </div>
+    <div class="nav-item">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <div class="nav-label">Rechercher</div>
+    </div>
+    <div class="nav-item">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <div class="nav-label">Événements</div>
+    </div>
+    <div class="nav-item">
+      <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2M12 11a4 4 0 100-8 4 4 0 000 8z"/></svg>
+      <div class="nav-label">Profil</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
